@@ -1,0 +1,108 @@
+#ifndef LILLY_DEFS_H
+#define LILLY_DEFS_H
+
+/* Standard PAL TIA colour names from the cc2600 headers.  Both the SDL2
+   build and the cc2600 build include this file. */
+#ifndef PAL
+#define PAL
+#endif
+
+/* Captured PAL TIA colours used by the game. */
+#define COLOR_BLACK VCS_BLACK
+#define COLOR_DIGIT 0x3C
+#define COLOR_LILLY 0x4C
+#define COLOR_ANIMAL VCS_ORANGE
+#define COLOR_CROC 0x3A
+#define COLOR_TERRAIN 0x24
+#define COLOR_STATUS_BG 0xA3
+#define VCS_BLACK 0x00
+#define VCS_ORANGE 0x4A
+
+/* TIA playfield and bit masks. */
+#define HIGH_BIT_MASK 0x80
+#define LOW_NIBBLE_MASK 0x0F
+#define HIGH_NIBBLE_MASK 0xF0
+#define BYTE_MASK 0xFF
+#define PF0_SOLID_LEFT 0xF0
+
+/* BCD helpers. */
+#define BCD_CARRY 0x10
+#define BCD_ADJUST 0x07
+#define BCD_HIGH_CARRY_LIMIT 0x90
+#define BCD_HIGH_CARRY_ADJUST 0xA0
+
+/* Shared sprite positions, thresholds and timers. */
+#define MAX_X 0x9F
+#define HAWK_PATH_STEP 0x1D
+#define HAWK_PATH_UPDATE_MASK 0x3F
+#define HAWK_Y_MASK 0x1F
+#define HAWK_X_MAX 0x88
+#define HAWK_START_X 0x50
+#define HAWK_START_Y 0x1E
+#define ANIMAL_ODD_START_X 0x50
+#define ANIMAL_CENTER_X 0x4C
+#define ANIMAL_LEFT_X 0x2C
+#define ANIMAL_RIGHT_X 0x6C
+#define CROC_START_X 0x3C
+#define LILLY_START_Y 0x24
+#define LILLY_GROUND_Y 0x28
+#define LILLY_GROUND_TOP 0x29
+#define LILLY_CROC_SAFE_Y 0x36
+#define LILLY_FALL_DEATH_Y 0x48
+#define LILLY_RESPAWN_Y 0x80
+#define LILLY_Y_LIMIT 0xFF
+#define LILLY_Y_SEARCH_NONE 0x7F
+#define LILLY_JUMP_FAST_LIMIT 0x0C
+#define LILLY_JUMP_APEX 0x1C
+#define LILLY_DIR_LEFT 0x08
+#define FALL_WHISTLE_Y 0x4C
+#define START_LIVES 0x05
+#define COUNTDOWN_START_MID 0x10
+#define COUNTDOWN_LOW_RELOAD 0x99
+#define DEATH_TIMER_START 0x0F
+#define JUMP_TIMER_START 0x08
+
+/* Scene snapshot, terrain and frame bits. */
+#define SCENE_SNAP_ANIMAL_VISIBLE_BIT 0x10
+#define SCENE_SNAP_ANIMAL_FRAME_BIT 0x20
+#define SCENE_SNAP_CROC_FRAME_BIT 0x40
+#define SCENE_SNAP_HAWK_VISIBLE_BIT 0x80
+#define ANIMATION_FRAME_BIT 0x10
+#define CROC_DEADLY_FRAME_BIT 0x80
+#define TERRAIN_SEASON_MASK 0x1F
+#define ANIMATION_UPDATE_MASK 0x1F
+#define SPECIAL_SCENE_MASK 0x0F
+#define TERRAIN_ANIM_PF1_VARIANT_BIT 0x04
+#define TERRAIN_ANIM_PF2_VARIANT_BIT 0x08
+#define TERRAIN_ANIM_WRAP_VALUE 0x0D
+#define FRAME_EVERY_4_MASK 0x03
+#define FRAME_EVERY_8_MASK 0x07
+
+/* Shared audio register values and game music constants. */
+#define AUDIO_CONTROL_DEATH 0x03
+#define AUDIO_CONTROL_JUMP 0x04
+#define AUDIO_CONTROL_MUSIC 0x0C
+#define AUDIO_FREQ_DEATH 0x1F
+#define AUDIO_VOLUME_MAX 0x0F
+#define AUDIO_VOLUME_OFF 0x00
+#define AUDIO_VOLUME_MUSIC 0x08
+#define AUDIO_CONTROL_PHASE0_MASK 0x03
+#define AUDIO_CONTROL_PHASE_MASK 0x0C
+#define AUDIO_CONTROL_MASK 0x0F
+#define AUDIO_FREQUENCY_MASK 0x1F
+#define AUDIO_VOLUME_MASK 0x0F
+#define AUDIO_COUNTER_BIT_0 0x01
+#define AUDIO_COUNTER_BIT_1 0x02
+#define AUDIO_COUNTER_BIT_2 0x04
+#define AUDIO_COUNTER_BIT_3 0x08
+#define AUDIO_COUNTER_BIT_4 0x10
+#define AUDIO_NOISE_HOLD_MASK 0x1E
+#define AUDIO_PULSE_HOLD_MASK 0x0E
+#define AUDIO_PULSE_SHIFT_MASK 0x07
+#define AUDIO_PULSE_MATCH 0x0A
+#define AUDIO_SAMPLE_MAX 0x7FFF
+#define MUSIC_TIMER_RELOAD 0x7F
+#define MUSIC_BASS_MARKER 0xF0
+#define BASS_ENVELOPE_START 0x0A
+
+#endif
