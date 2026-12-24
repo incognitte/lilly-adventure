@@ -1,68 +1,28 @@
-# Prerequisites
-*.d
+# User-supplied ROMs are not redistributed with this template.
+/ROM/*
+!/ROM/README.md
 
-# Compiled Object files
-*.slo
-*.lo
+# Local toolchains, downloads, builds, and emulator state.
+/.tools/
+/.cache/
+/work/
+/projects/
+/.gopher2600/
+/.stella/
+/.mcp.json
+
+# Build outputs.
+/lilly-adventure
 *.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
-*.lib
+*.so
 
-# Executables
-*.exe
-*.out
-*.app
+# Python helpers.
+__pycache__/
+*.pyc
 
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
+# Generated test fixture; recreate with tests/make_test_rom.py.
+/tests/fixtures/*.bin
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
-*.tmp
-*.log
-*.bak
-*.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# Upstream PR preparation artifacts are local to the contributor.
+/pr/
